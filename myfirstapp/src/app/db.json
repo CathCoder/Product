@@ -1,0 +1,14 @@
+{
+  "product": [
+    { "id": 1, "name": "Laptop", "price": 75000 },
+    { "id": 2, "name": "Smartphone", "price": 45000 },
+    { "id": 3, "name": "Headphones", "price": 2500 },
+    { "id": 4, "name": "Keyboard", "price": 1500 },
+    { "id": 5, "name": "Mouse", "price": 800 },
+    { "id": 6, "name": "Monitor", "price": 12000 },
+    { "id": 7, "name": "Printer", "price": 8500 },
+    { "id": 8, "name": "Tablet", "price": 30000 },
+    { "id": 9, "name": "Smartwatch", "price": 12000 },
+    { "id": 10, "name": "Speaker", "price": 5000 }
+  ]
+}

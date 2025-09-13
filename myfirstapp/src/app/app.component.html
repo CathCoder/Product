@@ -1,0 +1,51 @@
+ 
+
+
+<app-productlist></app-productlist>
+
+
+<app-counter1></app-counter1>
+<app-counter2></app-counter2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+  <label>
+    <input type="checkbox" (change)="toggleCheckbox('fruits')" /> Fruits
+  </label>
+  <label>
+    <input type="checkbox" (change)="toggleCheckbox('vegetables')" /> Vegetables
+  </label>
+</div>
+<br><br>
+
+<div>
+  <select>
+    <option value=""></option>
+    <!-- Display all items in fruitList, whether fruit or vegetable -->
+    <option *ngFor="let item of filteredList" [value]="item.fruitName || item.vegeName">
+      {{ item.fruitName || item.vegeName }}
+    </option>
+  </select>
+</div>
+
+<!-- <h1 [(ngModel)]="">
+</h1> -->
+
+ 
+<button (click)="submit()">Submit</button>
+
+
+
+
+
